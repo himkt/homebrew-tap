@@ -78,7 +78,7 @@
     "arm64_sonoma"
   ],
   "tap": "himkt/tap",
-  "tap_git_head": "089256d81b986addd5da12063b1b3db7a462f27e",
+  "tap_git_head": "c04218f76b3294930b2b3a51f6f0d010a8d686a5",
   "token": "vigil",
   "url": "https://github.com/morishin/Vigil/releases/download/v1.1/Vigil.zip",
   "url_specs": {},
