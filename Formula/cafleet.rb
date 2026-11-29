@@ -1,15 +1,15 @@
 class Cafleet < Formula
   desc "Coding agent orchestrator for multi-agents collaboration across coding agent providers"
   homepage "https://github.com/himkt/cafleet"
-  url "https://github.com/himkt/cafleet/archive/refs/tags/0.35.7.tar.gz"
-  sha256 "c4f3e09419bc6c0d641199e57ebc594fa204f51cdcdd4670a96fe9c323e3a231"
+  url "https://github.com/himkt/cafleet/archive/refs/tags/0.36.0.tar.gz"
+  sha256 "67be3c6b436f5e99743badedf8dbfadd7a8a6a7649143a6fcaf3cb3107454ec4"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/himkt/cafleet/releases/download/0.35.7"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "1a92f74c2bd600ceaedf481297bd0e45e0da4ada63d6c2fc43d13795cf3ddb97"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "3dcb58a8a12152efb62103a551671197de16c9a5ff264c01a62f42e1ab799ba4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "a7c84edf27d9fdcf3c914de33eced7c7d66e4b95dba10882ead115884e6dd615"
+    root_url "https://github.com/himkt/cafleet/releases/download/0.36.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "5a068a094fef5ae66fecf40c234337fcb3c5160588883f3e78c1aae8f6f22c41"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "b8a86d6c0cb062de44b25a51cde875196ac42da5b88f1a16773f7bb4f9ebf81d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "b5f86ae4e85ff81f2a0898446f615da31513cad29cb788d579440b2d67dc254e"
   end
 
   # mise.toml pins the whole toolchain (node, pnpm, rust, zig), so it is the only build dep
