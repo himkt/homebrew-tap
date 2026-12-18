@@ -77,7 +77,7 @@
     "arm64_big_sur"
   ],
   "tap": "himkt/tap",
-  "tap_git_head": "90171072a95c947b4727ba0b740350d5dfa0ee49",
+  "tap_git_head": "79d6cf080874ab8011c1fe7571f874a52683ec3d",
   "token": "voicevox",
   "url": "https://github.com/VOICEVOX/voicevox/releases/download/0.25.0/VOICEVOX.0.25.0-arm64.dmg",
   "url_specs": {},
