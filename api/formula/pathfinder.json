@@ -77,7 +77,7 @@
   "service": null,
   "skip_livecheck": false,
   "tap": "himkt/tap",
-  "tap_git_head": "ce6eda3b57e0472ef1bc2d365c422168ffcc91ad",
+  "tap_git_head": "31103dd49582acfb392f54eb6cda7ca76da5fdc0",
   "test_dependencies": [],
   "urls": {
     "stable": {

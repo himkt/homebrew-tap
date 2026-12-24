@@ -4,22 +4,22 @@
   "bottle": {
     "stable": {
       "rebuild": 0,
-      "root_url": "https://github.com/himkt/cafleet/releases/download/0.42.0",
+      "root_url": "https://github.com/himkt/cafleet/releases/download/0.42.1",
       "files": {
         "arm64_sonoma": {
           "cellar": ":any_skip_relocation",
-          "url": "https://github.com/himkt/cafleet/releases/download/0.42.0/cafleet-0.42.0.arm64_sonoma.bottle.tar.gz",
-          "sha256": "2b0d0aa0c880be4e587eefb888401603a2f39749575aaa86dbbf7fb51635cf30"
+          "url": "https://github.com/himkt/cafleet/releases/download/0.42.1/cafleet-0.42.1.arm64_sonoma.bottle.tar.gz",
+          "sha256": "75715678de7c1426aeceee46268bf51210142acf4b084b52c7b80d926dec5f32"
         },
         "x86_64_linux": {
           "cellar": ":any_skip_relocation",
-          "url": "https://github.com/himkt/cafleet/releases/download/0.42.0/cafleet-0.42.0.x86_64_linux.bottle.tar.gz",
-          "sha256": "6e1a9506bc163ffd823c45c7a2503d5897da0d7e79bc8417ed22cccd91d02643"
+          "url": "https://github.com/himkt/cafleet/releases/download/0.42.1/cafleet-0.42.1.x86_64_linux.bottle.tar.gz",
+          "sha256": "8714dd1b8093387af5dbf27926c342b544e17528ffc0ce56d951431b67e40db4"
         },
         "arm64_linux": {
           "cellar": ":any_skip_relocation",
-          "url": "https://github.com/himkt/cafleet/releases/download/0.42.0/cafleet-0.42.0.arm64_linux.bottle.tar.gz",
-          "sha256": "677a07b005345aa988cdfa404c3d48c1d36001b5f71c55c81fef2ebf9dd96e9e"
+          "url": "https://github.com/himkt/cafleet/releases/download/0.42.1/cafleet-0.42.1.arm64_linux.bottle.tar.gz",
+          "sha256": "9c9853646a6fbc5d9f6abbfa52bbe8638d9ab597d063d854ddd3963726d15203"
         }
       }
     }
@@ -66,21 +66,21 @@
   "requirements": [],
   "revision": 0,
   "ruby_source_checksum": {
-    "sha256": "8679bd971e0a508462b1bba0e4eb8e20cea6398ee87d250ab7e37918a5dfe374"
+    "sha256": "39e2a481a1eec54ef4b076adc73a94215d8bd9af57de14472297db48771ea199"
   },
   "ruby_source_path": "Formula/cafleet.rb",
   "service": null,
   "skip_livecheck": false,
   "tap": "himkt/tap",
-  "tap_git_head": "ce6eda3b57e0472ef1bc2d365c422168ffcc91ad",
+  "tap_git_head": "31103dd49582acfb392f54eb6cda7ca76da5fdc0",
   "test_dependencies": [],
   "urls": {
     "stable": {
-      "url": "https://github.com/himkt/cafleet/archive/refs/tags/0.42.0.tar.gz",
+      "url": "https://github.com/himkt/cafleet/archive/refs/tags/0.42.1.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "bf6fe1b0be55c46360fb755b0b4fc65359332047cbc6695f87e61c13d2c5a111"
+      "checksum": "dfdb57e8895482f78b847e6b1e4f653dd0826f34fab9385971c06a3757b44294"
     }
   },
   "uses_from_macos": [],
@@ -89,7 +89,7 @@
   "version_scheme": 0,
   "versioned_formulae": [],
   "versions": {
-    "stable": "0.42.0",
+    "stable": "0.42.1",
     "head": null,
     "bottle": true
   }
